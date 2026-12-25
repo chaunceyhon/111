@@ -1,5 +1,0 @@
-sample	width	comparisons	ranked_candidates	english_candidates	diffs	equal_errors
-fixture	32	20	10	5	0	normal:iphone:Parse(InvalidPinyin);ranked:iphone:Parse(InvalidPinyin);english:O1:InvalidQuery
-fixture	48	20	10	5	0	normal:iphone:Parse(InvalidPinyin);ranked:iphone:Parse(InvalidPinyin);english:O1:InvalidQuery
-real	32	20	30	17988	0	normal:ou:TooManyCandidates { max: 20 };normal:iphone:Parse(InvalidPinyin);ranked:iphone:Parse(InvalidPinyin);english:O1:InvalidQuery
-real	48	20	30	17988	0	normal:ou:TooManyCandidates { max: 20 };normal:iphone:Parse(InvalidPinyin);ranked:iphone:Parse(InvalidPinyin);english:O1:InvalidQuery

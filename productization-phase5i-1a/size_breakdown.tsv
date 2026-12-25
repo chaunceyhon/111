@@ -1,5 +1,0 @@
-sample	width	directory	value_bytes	descriptors	source_dictionary	index64	manifest	runtime	mapping	archive	combined	v2	v3b	runtime_vs_v2_pct_saved	runtime_vs_b_pct_saved	combined_vs_b_pct_saved
-fixture	32	224	41	88	106	143	0	602	112	823	1537	NA	NA	NA	NA	NA
-fixture	48	336	41	0	106	143	0	626	112	823	1561	NA	NA	NA	NA	NA
-real	32	663072	312561	282744	228307	462599	698	1949981	331536	8227382	10508899	9726837	3369730	79.95257	42.13243	-211.86175
-real	48	994608	312561	0	228307	462599	698	1998773	331536	8227382	10557691	9726837	3369730	79.45095	40.68448	-213.30970
