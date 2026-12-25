@@ -1,0 +1,111 @@
+channel	query	mode	status	candidates	paths	nodes	base_nodes	extension_nodes	both_sources_candidates	text_order_eq	score_eq	rank_eq	entry_ids_eq	provenance_eq	evidence_eq	error_eq	result_eq	diagnostics_eq	work	diag_except_work_eq	offsets	hit_bag_diff_offsets	hit_order_diff_offsets
+ranked	nihao	full	Ok(())	20	61	105	86	19	4	true	true	true	true	true	true	true	true	true	815	true	5	0	0
+ranked	nihao	base	Ok(())	20	42	82	82	0	0	false	false	false	false	false	false	true	false	false	472	false	5	3	3
+ranked	nihao	extension	Ok(())	20	186	357	0	357	0	false	false	false	false	false	false	true	false	false	487	false	5	4	4
+ranked	nihao	both	Ok(())	20	61	105	86	19	4	true	true	true	true	true	true	true	true	false	959	true	5	0	3
+ranked	nihao	rejoin	Ok(())	20	61	105	86	19	4	true	true	true	true	true	true	true	true	true	815	true	5	0	0
+exhaustive	nihao	full	Err(TooManyCandidates { max: 20 })	0	0	0	0	0	0	true	true	true	true	true	true	true	true	true	815	true	5	0	0
+exhaustive	nihao	base	Err(TooManyCandidates { max: 20 })	0	0	0	0	0	0	true	true	true	true	true	true	true	true	false	472	false	5	3	3
+exhaustive	nihao	extension	Err(TooManyCandidates { max: 20 })	0	0	0	0	0	0	true	true	true	true	true	true	true	true	false	487	false	5	4	4
+exhaustive	nihao	both	Err(TooManyCandidates { max: 20 })	0	0	0	0	0	0	true	true	true	true	true	true	true	true	false	959	true	5	0	3
+exhaustive	nihao	rejoin	Err(TooManyCandidates { max: 20 })	0	0	0	0	0	0	true	true	true	true	true	true	true	true	true	815	true	5	0	0
+ranked	zhongguo	full	Ok(())	20	215	367	157	210	17	true	true	true	true	true	true	true	true	true	1609	true	8	0	0
+ranked	zhongguo	base	Ok(())	20	43	83	83	0	0	false	false	false	false	false	false	true	false	false	1161	false	8	5	5
+ranked	zhongguo	extension	Ok(())	20	144	228	0	228	0	false	false	false	false	false	false	true	false	false	1136	false	8	7	7
+ranked	zhongguo	both	Ok(())	20	215	367	157	210	17	true	true	true	true	true	true	true	true	false	2297	true	8	0	5
+ranked	zhongguo	rejoin	Ok(())	20	215	367	157	210	17	true	true	true	true	true	true	true	true	true	1609	true	8	0	0
+ranked	beijing	full	Ok(())	20	198	318	157	161	17	true	true	true	true	true	true	true	true	true	8115	true	7	0	0
+ranked	beijing	base	Ok(())	20	59	143	143	0	0	false	false	false	false	false	false	true	false	false	4138	false	7	5	5
+ranked	beijing	extension	Ok(())	20	87	91	0	91	0	false	true	false	false	false	false	true	false	false	4923	false	7	5	5
+ranked	beijing	both	Ok(())	20	198	318	157	161	17	true	true	true	true	true	true	true	true	false	9061	true	7	0	5
+ranked	beijing	rejoin	Ok(())	20	198	318	157	161	17	true	true	true	true	true	true	true	true	true	8115	true	7	0	0
+exhaustive	beijing	full	Err(TooManyCandidates { max: 20 })	0	0	0	0	0	0	true	true	true	true	true	true	true	true	true	6202	true	7	0	0
+exhaustive	beijing	base	Err(TooManyCandidates { max: 20 })	0	0	0	0	0	0	true	true	true	true	true	true	true	true	false	2352	false	7	5	5
+exhaustive	beijing	extension	Err(TooManyCandidates { max: 20 })	0	0	0	0	0	0	true	true	true	true	true	true	true	true	false	4736	false	7	5	5
+exhaustive	beijing	both	Err(TooManyCandidates { max: 20 })	0	0	0	0	0	0	true	true	true	true	true	true	true	true	false	7088	false	7	0	5
+exhaustive	beijing	rejoin	Err(TooManyCandidates { max: 20 })	0	0	0	0	0	0	true	true	true	true	true	true	true	true	true	6202	true	7	0	0
+ranked	rengongzhineng	full	Ok(())	20	16085	56774	19715	37059	20	true	true	true	true	true	true	true	true	true	9810	true	14	0	0
+ranked	rengongzhineng	base	Ok(())	20	221	817	817	0	0	false	false	false	false	false	false	true	false	false	5257	false	14	9	9
+ranked	rengongzhineng	extension	Ok(())	20	6195	20075	0	20075	0	false	true	false	false	false	false	true	false	false	5697	false	14	10	10
+ranked	rengongzhineng	both	Ok(())	20	16085	56774	19715	37059	20	true	true	true	true	true	true	true	true	false	12145	true	14	0	8
+ranked	rengongzhineng	rejoin	Ok(())	20	16085	56774	19715	37059	20	true	true	true	true	true	true	true	true	true	9810	true	14	0	0
+ranked	zg	full	Ok(())	20	133	133	20	113	17	true	true	true	true	true	true	true	true	true	7521	true	2	0	0
+ranked	zg	base	Ok(())	20	20	20	20	0	0	true	true	true	false	false	false	true	false	false	1993	false	2	2	2
+ranked	zg	extension	Ok(())	20	87	87	0	87	0	false	true	false	false	false	false	true	false	false	6872	false	2	2	2
+ranked	zg	both	Ok(())	20	133	133	20	113	17	true	true	true	true	true	true	true	true	false	8865	true	2	0	2
+ranked	zg	rejoin	Ok(())	20	133	133	20	113	17	true	true	true	true	true	true	true	true	true	7521	true	2	0	0
+ranked	bj	full	Ok(())	20	207	207	20	187	14	true	true	true	true	true	true	true	true	true	5842	true	2	0	0
+ranked	bj	base	Ok(())	20	20	20	20	0	0	true	true	true	false	false	false	true	false	false	1088	false	2	2	2
+ranked	bj	extension	Ok(())	20	178	178	0	178	0	false	true	false	false	false	false	true	false	false	5312	false	2	2	2
+ranked	bj	both	Ok(())	20	207	207	20	187	14	true	true	true	true	true	true	true	true	false	6400	true	2	0	2
+ranked	bj	rejoin	Ok(())	20	207	207	20	187	14	true	true	true	true	true	true	true	true	true	5842	true	2	0	0
+ranked	newyork	full	Ok(())	0	0	0	0	0	0	true	true	true	true	true	true	true	true	true	324	true	7	0	0
+ranked	newyork	base	Ok(())	0	0	0	0	0	0	true	true	true	true	true	true	true	true	false	251	true	7	3	3
+ranked	newyork	extension	Ok(())	0	0	0	0	0	0	true	true	true	true	true	true	true	true	false	105	false	7	6	6
+ranked	newyork	both	Ok(())	0	0	0	0	0	0	true	true	true	true	true	true	true	true	false	554	true	7	0	2
+ranked	newyork	rejoin	Ok(())	0	0	0	0	0	0	true	true	true	true	true	true	true	true	true	324	true	7	0	0
+ranked	python	full	Ok(())	0	0	0	0	0	0	true	true	true	true	true	true	true	true	true	456	true	6	0	0
+ranked	python	base	Ok(())	0	0	0	0	0	0	true	true	true	true	true	true	true	true	false	267	true	6	4	4
+ranked	python	extension	Ok(())	0	0	0	0	0	0	true	true	true	true	true	true	true	true	false	435	true	6	4	4
+ranked	python	both	Ok(())	0	0	0	0	0	0	true	true	true	true	true	true	true	true	false	702	true	6	0	2
+ranked	python	rejoin	Ok(())	0	0	0	0	0	0	true	true	true	true	true	true	true	true	true	456	true	6	0	0
+ranked	iphone	full	Err(Parse(InvalidPinyin))	0	0	0	0	0	0	true	true	true	true	true	true	true	true	true	0	true	6	0	0
+ranked	iphone	base	Err(Parse(InvalidPinyin))	0	0	0	0	0	0	true	true	true	true	true	true	true	true	true	0	true	6	3	3
+ranked	iphone	extension	Err(Parse(InvalidPinyin))	0	0	0	0	0	0	true	true	true	true	true	true	true	true	true	0	true	6	4	4
+ranked	iphone	both	Err(Parse(InvalidPinyin))	0	0	0	0	0	0	true	true	true	true	true	true	true	true	true	0	true	6	0	1
+ranked	iphone	rejoin	Err(Parse(InvalidPinyin))	0	0	0	0	0	0	true	true	true	true	true	true	true	true	true	0	true	6	0	0
+ranked	app	full	Ok(())	20	254	494	151	343	17	true	true	true	true	true	true	true	true	true	1801	true	3	0	0
+ranked	app	base	Ok(())	20	20	39	39	0	0	false	false	false	false	false	false	true	false	false	516	false	3	3	3
+ranked	app	extension	Ok(())	20	559	1105	0	1105	0	false	true	false	false	false	false	true	false	false	1665	false	3	3	3
+ranked	app	both	Ok(())	20	254	494	151	343	17	true	true	true	true	true	true	true	true	false	2181	true	3	0	3
+ranked	app	rejoin	Ok(())	20	254	494	151	343	17	true	true	true	true	true	true	true	true	true	1801	true	3	0	0
+ranked	apple	full	Ok(())	20	171	342	72	270	18	true	true	true	true	true	true	true	true	true	505	true	5	0	0
+ranked	apple	base	Ok(())	20	20	40	40	0	0	false	true	false	false	false	false	true	false	false	240	false	5	5	5
+ranked	apple	extension	Ok(())	6	105	210	0	210	0	false	false	false	false	false	false	true	false	false	459	false	5	5	5
+ranked	apple	both	Ok(())	20	171	342	72	270	18	true	true	true	true	true	true	true	true	false	699	true	5	0	3
+ranked	apple	rejoin	Ok(())	20	171	342	72	270	18	true	true	true	true	true	true	true	true	true	505	true	5	0	0
+ranked	ai	full	Ok(())	20	25	25	20	5	3	true	true	true	true	true	true	true	true	true	175	true	2	0	0
+ranked	ai	base	Ok(())	20	20	20	20	0	0	true	true	true	false	false	false	true	false	false	163	false	2	1	1
+ranked	ai	extension	Ok(())	3	5	5	0	5	0	false	false	false	false	false	false	true	false	false	22	false	2	1	1
+ranked	ai	both	Ok(())	20	25	25	20	5	3	true	true	true	true	true	true	true	true	false	185	true	2	0	1
+ranked	ai	rejoin	Ok(())	20	25	25	20	5	3	true	true	true	true	true	true	true	true	true	175	true	2	0	0
+ranked	aaba	full	Ok(())	20	388	1084	511	573	18	true	true	true	true	true	true	true	true	true	418	true	4	0	0
+ranked	aaba	base	Ok(())	20	39	96	96	0	0	false	true	false	false	false	false	true	false	false	272	false	4	4	4
+ranked	aaba	extension	Ok(())	20	734	2007	0	2007	0	false	false	false	false	false	false	true	false	false	255	false	4	4	4
+ranked	aaba	both	Ok(())	20	388	1084	511	573	18	true	true	true	true	true	true	true	true	false	527	true	4	0	3
+ranked	aaba	rejoin	Ok(())	20	388	1084	511	573	18	true	true	true	true	true	true	true	true	true	418	true	4	0	0
+ranked	zhouyenvameixue	full	Ok(())	20	14645	66387	28201	38186	19	true	true	true	true	true	true	true	true	true	2644	true	15	0	0
+ranked	zhouyenvameixue	base	Ok(())	20	191	1008	1008	0	0	false	false	false	false	false	false	true	false	false	2194	false	15	11	11
+ranked	zhouyenvameixue	extension	Ok(())	20	1765	6455	0	6455	0	false	false	false	false	false	false	true	false	false	1395	false	15	11	11
+ranked	zhouyenvameixue	both	Ok(())	20	14645	66387	28201	38186	19	true	true	true	true	true	true	true	true	false	3589	true	15	0	7
+ranked	zhouyenvameixue	rejoin	Ok(())	20	14645	66387	28201	38186	19	true	true	true	true	true	true	true	true	true	2644	true	15	0	0
+english	newyork	full	Ok(())	3	3	3	3	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	newyork	base	Ok(())	3	3	3	3	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	newyork	extension	Ok(())	0	0	0	0	0	0	false	false	false	false	false	false	true	false	NA	NA	NA	NA	NA	NA
+english	newyork	both	Ok(())	3	3	3	3	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	newyork	rejoin	Ok(())	3	3	3	3	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	python	full	Ok(())	13	13	13	13	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	python	base	Ok(())	13	13	13	13	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	python	extension	Ok(())	0	0	0	0	0	0	false	false	false	false	false	false	true	false	NA	NA	NA	NA	NA	NA
+english	python	both	Ok(())	13	13	13	13	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	python	rejoin	Ok(())	13	13	13	13	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	iphone	full	Ok(())	8	8	8	8	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	iphone	base	Ok(())	8	8	8	8	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	iphone	extension	Ok(())	0	0	0	0	0	0	false	false	false	false	false	false	true	false	NA	NA	NA	NA	NA	NA
+english	iphone	both	Ok(())	8	8	8	8	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	iphone	rejoin	Ok(())	8	8	8	8	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	app	full	Ok(())	64	64	64	64	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	app	base	Ok(())	64	64	64	64	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	app	extension	Ok(())	0	0	0	0	0	0	false	false	false	false	false	false	true	false	NA	NA	NA	NA	NA	NA
+english	app	both	Ok(())	64	64	64	64	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	app	rejoin	Ok(())	64	64	64	64	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	apple	full	Ok(())	64	64	64	64	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	apple	base	Ok(())	64	64	64	64	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	apple	extension	Ok(())	0	0	0	0	0	0	false	false	false	false	false	false	true	false	NA	NA	NA	NA	NA	NA
+english	apple	both	Ok(())	64	64	64	64	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	apple	rejoin	Ok(())	64	64	64	64	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	ai	full	Ok(())	64	64	64	64	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	ai	base	Ok(())	64	64	64	64	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	ai	extension	Ok(())	0	0	0	0	0	0	false	false	false	false	false	false	true	false	NA	NA	NA	NA	NA	NA
+english	ai	both	Ok(())	64	64	64	64	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA
+english	ai	rejoin	Ok(())	64	64	64	64	0	0	true	true	true	true	true	true	true	true	NA	NA	NA	NA	NA	NA

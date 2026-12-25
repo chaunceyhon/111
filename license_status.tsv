@@ -1,0 +1,3 @@
+pack	repository	commit	license_or_notice	readme	user_decision	redistribution
+base	fengyuemoo/jiuyi-ime-diction	352be2cc496b8d59747df5e0af88a89179930b89	not found in tree	Dictionary files and build notes	fixed source for base	not established
+extension	chaunceyhon/data-dict-scel	63e6d420142b2c051729a76dd69ffd880ace3d10	not found in tree	SCEL dictionary description and code link	fixed source for extension	not established

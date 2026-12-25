@@ -1,0 +1,5 @@
+layer	location	current	required
+from_shards	resource_provider.rs:50	26 unique initials; old IDs local to shard	Bind edition and pack; sparse logical ID resolution
+Chinese	dictionary.rs:76	Composite appends hits; sums separate work	Single logical index walk over ordered old-ID posting streams before scoring
+English	language.rs:85	One English source; extension has no English rows here	Route to base here; any future union before top-K
+Runtime	composition.rs:533	One Arc per channel	Share pack-aware provider behind existing traits; no host changes
